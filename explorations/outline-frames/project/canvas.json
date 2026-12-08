@@ -1,0 +1,74 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-08T12:07:30Z"
+ },
+ "title": "ALA outline frames",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 1760,
+   "title": "Line work \u00b7 system"
+  },
+  "Post.dc.html": {
+   "x": 0,
+   "y": 2240,
+   "w": 1080,
+   "h": 1350,
+   "title": "Post 4:5 \u00b7 leaf cropped"
+  },
+  "Story.dc.html": {
+   "x": 1160,
+   "y": 2240,
+   "w": 1080,
+   "h": 1920,
+   "title": "Story 9:16 \u00b7 sun and river lines"
+  },
+  "WebHero.dc.html": {
+   "x": 2320,
+   "y": 2240,
+   "w": 1440,
+   "h": 900,
+   "title": "Website hero \u00b7 palm, unframed"
+  },
+  "Editorial.dc.html": {
+   "x": 0,
+   "y": 3710,
+   "w": 1080,
+   "h": 1350,
+   "title": "Post 4:5 \u00b7 drawn past the photo"
+  },
+  "TableCard.dc.html": {
+   "x": 2320,
+   "y": 3260,
+   "w": 840,
+   "h": 1188,
+   "title": "Caf\u00e9 table card \u00b7 sprig and reeds"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Post.dc.html",
+  "Story.dc.html",
+  "WebHero.dc.html",
+  "Editorial.dc.html",
+  "TableCard.dc.html"
+ ],
+ "notes": {
+  "apps": {
+   "x": 0,
+   "y": 1980,
+   "text": "On real photos and paper",
+   "kind": "title1",
+   "maxW": 3760
+  }
+ },
+ "designSystems": []
+}
